@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591038031956",
+    "project_id": "sign-language-90d49",
+    "storage_bucket": "sign-language-90d49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591038031956:android:c659626c69509341a7e5c1",
+        "android_client_info": {
+          "package_name": "com.example.signlang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc9j8goQpWEed1e7vHyhwZA3VEH2Gz03Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
